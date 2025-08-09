@@ -1,0 +1,593 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\views\\loginview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\views\\loginview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\layouts\\defaultlayout.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\layouts\\defaultlayout.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\router\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\router\\index.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\stores\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\stores\\user.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\header.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\header.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\footer.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\footer.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\views\\homeview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\views\\homeview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\views\\registerview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\views\\registerview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\views\\admindasboard.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\views\\admindasboard.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\utils\\axios.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\utils\\axios.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\views\\foodlistview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\views\\foodlistview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\views\\cartview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\views\\cartview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\vite.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\models\\userlogindtocs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\models\\userlogindtocs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\utils\\axios.ts||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\utils\\axios.ts||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\env.d.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\tsconfig.app.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\tsconfig.app.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\views\\myorderview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\views\\myorderview.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\tsconfig.node.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\tsconfig.node.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\admin\\adminusers.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\admin\\adminusers.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\admin\\adminproducts.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\admin\\adminproducts.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\admin\\adminorders.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\admin\\adminorders.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\admin\\admincategories.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\admin\\admincategories.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\models\\mapcrudextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\models\\mapcrudextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\vue-project\\src\\components\\icons\\iconcommunity.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\vue-project\\src\\components\\icons\\iconcommunity.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|n:\\ky5\\block2\\csharp6\\assignmentfinal_ph55482\\assfinal_ph55482\\assfinal_ph55482\\_efcore\\gendbcontext-model.bat||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{5C98EF4A-332E-4881-9D20-582ABE7BF5A8}|AssFinal_PH55482\\AssFinal_PH55482.csproj|solutionrelative:assfinal_ph55482\\_efcore\\gendbcontext-model.bat||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "user.ts",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\stores\\user.ts",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\stores\\user.ts",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\stores\\user.ts",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\stores\\user.ts",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-03T16:06:21.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Header.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Header.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\Header.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Header.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\Header.vue",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:17:16.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DefaultLayout.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Layouts\\DefaultLayout.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\Layouts\\DefaultLayout.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Layouts\\DefaultLayout.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\Layouts\\DefaultLayout.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:16:17.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "index.ts",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\router\\index.ts",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\router\\index.ts",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\router\\index.ts",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\router\\index.ts",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-03T16:03:09.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "main.ts",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\main.ts",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\main.ts",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\main.ts",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\main.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-03T16:11:55.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeView.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\HomeView.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\views\\HomeView.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\HomeView.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\views\\HomeView.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T16:40:22.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminDasboard.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\AdminDasboard.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\views\\AdminDasboard.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\AdminDasboard.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\views\\AdminDasboard.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:38:07.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginView.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\LoginView.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\views\\LoginView.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\LoginView.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\views\\LoginView.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T16:36:42.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Program.cs",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\Program.cs",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Program.cs",
+              "RelativeToolTip": "AssFinal_PH55482\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:42:21.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Footer.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Footer.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\Footer.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Footer.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\Footer.vue",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:18:02.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\Models\\AppDbContext.cs",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "AssFinal_PH55482\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAUwGsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:37:37.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterView.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\RegisterView.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\views\\RegisterView.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\RegisterView.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\views\\RegisterView.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:02:47.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "App.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\App.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\App.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\App.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\App.vue",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T16:55:40.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\Properties\\launchSettings.json",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Properties\\launchSettings.json",
+              "RelativeToolTip": "AssFinal_PH55482\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T19:48:11.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "package.json",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\package.json",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\package.json",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\package.json",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T17:20:31.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\appsettings.json",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\appsettings.json",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\appsettings.json",
+              "RelativeToolTip": "AssFinal_PH55482\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-01T17:38:14.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "axios.ts",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T18:25:34.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FoodListView.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\FoodListView.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\views\\FoodListView.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\FoodListView.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\views\\FoodListView.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:20:51.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartView.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\CartView.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\views\\CartView.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\CartView.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\views\\CartView.vue",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:03:23.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "vite.config.ts",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\vite.config.ts",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\vite.config.ts",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\vite.config.ts",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\vite.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-04T17:21:02.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "index.html",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\index.html",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\index.html",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\index.html",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-08-04T22:17:27.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserLoginDtocs.cs",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Models\\UserLoginDtocs.cs",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\Models\\UserLoginDtocs.cs",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Models\\UserLoginDtocs.cs",
+              "RelativeToolTip": "AssFinal_PH55482\\Models\\UserLoginDtocs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T16:26:58.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "axios.ts",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\utils\\axios.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-03T16:34:49.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "tsconfig.app.json",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\tsconfig.app.json",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\tsconfig.app.json",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\tsconfig.app.json",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\tsconfig.app.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T16:19:08.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "env.d.ts",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\env.d.ts",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\env.d.ts",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\env.d.ts",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\env.d.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-08-03T16:21:01.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MyOrderView.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\MyOrderView.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\views\\MyOrderView.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\views\\MyOrderView.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\views\\MyOrderView.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:35:13.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "tsconfig.node.json",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\tsconfig.node.json",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\tsconfig.node.json",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\tsconfig.node.json",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\tsconfig.node.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-04T16:52:24.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AdminUsers.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminUsers.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminUsers.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminUsers.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminUsers.vue",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwDkAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:42:13.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminProducts.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminProducts.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminProducts.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminProducts.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminProducts.vue",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAFMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:39:44.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdminOrders.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminOrders.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminOrders.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminOrders.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminOrders.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:42:38.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdminCategories.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminCategories.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminCategories.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminCategories.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\Admin\\AdminCategories.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:43:11.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MapCrudExtensions.cs",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Models\\MapCrudExtensions.cs",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\Models\\MapCrudExtensions.cs",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\Models\\MapCrudExtensions.cs",
+              "RelativeToolTip": "AssFinal_PH55482\\Models\\MapCrudExtensions.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T17:45:34.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IconCommunity.vue",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\icons\\IconCommunity.vue",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\vue-project\\src\\components\\icons\\IconCommunity.vue",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\vue-project\\src\\components\\icons\\IconCommunity.vue",
+              "RelativeToolTip": "AssFinal_PH55482\\vue-project\\src\\components\\icons\\IconCommunity.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2025-08-03T17:14:38.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "genDbContext-Model.bat",
+              "DocumentMoniker": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\_efCore\\genDbContext-Model.bat",
+              "RelativeDocumentMoniker": "AssFinal_PH55482\\_efCore\\genDbContext-Model.bat",
+              "ToolTip": "N:\\Ky5\\Block2\\CSharp6\\AssignmentFinal_PH55482\\AssFinal_PH55482\\AssFinal_PH55482\\_efCore\\genDbContext-Model.bat",
+              "RelativeToolTip": "AssFinal_PH55482\\_efCore\\genDbContext-Model.bat",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000614|",
+              "WhenOpened": "2025-08-01T17:35:18.127Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+wwwroot\assets\AdminDasboard-Ct9-8GFD.js
+wwwroot\assets\index-BC9OH__z.js
+wwwroot\assets\index-CglR2TsE.css
+wwwroot\favicon.ico
+wwwroot\index.html

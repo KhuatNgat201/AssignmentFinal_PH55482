@@ -1,0 +1,537 @@
+{
+  "Version": 1,
+  "Hash": "m1FFsSBTgW56QSjQABZWG6lMcInW/dUoP108H7SuYew=",
+  "Source": "AssFinal_PH55482",
+  "BasePath": "_content/AssFinal_PH55482",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "AssFinal_PH55482\\wwwroot",
+      "Source": "AssFinal_PH55482",
+      "ContentRoot": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\",
+      "BasePath": "_content/AssFinal_PH55482",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\AdminDasboard-Ct9-8GFD.js",
+      "SourceId": "AssFinal_PH55482",
+      "SourceType": "Discovered",
+      "ContentRoot": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\",
+      "BasePath": "_content/AssFinal_PH55482",
+      "RelativePath": "assets/AdminDasboard-Ct9-8GFD#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cgdx41s86y",
+      "Integrity": "XKreN171NilHb2sqKIpAEo/YdRJuwsrnFrrvGW989Kg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\AdminDasboard-Ct9-8GFD.js"
+    },
+    {
+      "Identity": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\index-BC9OH__z.js",
+      "SourceId": "AssFinal_PH55482",
+      "SourceType": "Discovered",
+      "ContentRoot": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\",
+      "BasePath": "_content/AssFinal_PH55482",
+      "RelativePath": "assets/index-BC9OH__z#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "kbhdkbbngw",
+      "Integrity": "8KgM1WHonsxVovL5XxUhKOW0UEoCZy98TxbIjn6wRCs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\index-BC9OH__z.js"
+    },
+    {
+      "Identity": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\index-CglR2TsE.css",
+      "SourceId": "AssFinal_PH55482",
+      "SourceType": "Discovered",
+      "ContentRoot": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\",
+      "BasePath": "_content/AssFinal_PH55482",
+      "RelativePath": "assets/index-CglR2TsE#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8m2len6ntt",
+      "Integrity": "gKptbuT7CIFUWEv/0aeZgH13vBLL/CTUF8CtHwmeHQU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\index-CglR2TsE.css"
+    },
+    {
+      "Identity": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\favicon.ico",
+      "SourceId": "AssFinal_PH55482",
+      "SourceType": "Discovered",
+      "ContentRoot": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\",
+      "BasePath": "_content/AssFinal_PH55482",
+      "RelativePath": "favicon#[.{fingerprint}]?.ico",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "r8e75ffup4",
+      "Integrity": "23SrC3gzjB93j4OYxF9BA8ma6g6EWjEYp3ULTur9NEU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\favicon.ico"
+    },
+    {
+      "Identity": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\index.html",
+      "SourceId": "AssFinal_PH55482",
+      "SourceType": "Discovered",
+      "ContentRoot": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\",
+      "BasePath": "_content/AssFinal_PH55482",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "91tgaaorm1",
+      "Integrity": "/egaiTfR14YySqa/N1tKf4M0pPzhuUxhDSshblwaUnk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "assets/AdminDasboard-Ct9-8GFD.cgdx41s86y.js",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\AdminDasboard-Ct9-8GFD.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8745"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XKreN171NilHb2sqKIpAEo/YdRJuwsrnFrrvGW989Kg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cgdx41s86y"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/AdminDasboard-Ct9-8GFD.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XKreN171NilHb2sqKIpAEo/YdRJuwsrnFrrvGW989Kg="
+        }
+      ]
+    },
+    {
+      "Route": "assets/AdminDasboard-Ct9-8GFD.js",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\AdminDasboard-Ct9-8GFD.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8745"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XKreN171NilHb2sqKIpAEo/YdRJuwsrnFrrvGW989Kg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XKreN171NilHb2sqKIpAEo/YdRJuwsrnFrrvGW989Kg="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-BC9OH__z.js",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\index-BC9OH__z.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "213689"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8KgM1WHonsxVovL5XxUhKOW0UEoCZy98TxbIjn6wRCs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8KgM1WHonsxVovL5XxUhKOW0UEoCZy98TxbIjn6wRCs="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-BC9OH__z.kbhdkbbngw.js",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\index-BC9OH__z.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "213689"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8KgM1WHonsxVovL5XxUhKOW0UEoCZy98TxbIjn6wRCs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kbhdkbbngw"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-BC9OH__z.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8KgM1WHonsxVovL5XxUhKOW0UEoCZy98TxbIjn6wRCs="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-CglR2TsE.8m2len6ntt.css",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\index-CglR2TsE.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "233043"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gKptbuT7CIFUWEv/0aeZgH13vBLL/CTUF8CtHwmeHQU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8m2len6ntt"
+        },
+        {
+          "Name": "label",
+          "Value": "assets/index-CglR2TsE.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-gKptbuT7CIFUWEv/0aeZgH13vBLL/CTUF8CtHwmeHQU="
+        }
+      ]
+    },
+    {
+      "Route": "assets/index-CglR2TsE.css",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\assets\\index-CglR2TsE.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "233043"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"gKptbuT7CIFUWEv/0aeZgH13vBLL/CTUF8CtHwmeHQU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-gKptbuT7CIFUWEv/0aeZgH13vBLL/CTUF8CtHwmeHQU="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.ico",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4286"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"23SrC3gzjB93j4OYxF9BA8ma6g6EWjEYp3ULTur9NEU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 02 Aug 2025 16:35:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-23SrC3gzjB93j4OYxF9BA8ma6g6EWjEYp3ULTur9NEU="
+        }
+      ]
+    },
+    {
+      "Route": "favicon.r8e75ffup4.ico",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\favicon.ico",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4286"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/x-icon"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"23SrC3gzjB93j4OYxF9BA8ma6g6EWjEYp3ULTur9NEU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 02 Aug 2025 16:35:26 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "r8e75ffup4"
+        },
+        {
+          "Name": "label",
+          "Value": "favicon.ico"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-23SrC3gzjB93j4OYxF9BA8ma6g6EWjEYp3ULTur9NEU="
+        }
+      ]
+    },
+    {
+      "Route": "index.91tgaaorm1.html",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "428"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/egaiTfR14YySqa/N1tKf4M0pPzhuUxhDSshblwaUnk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "91tgaaorm1"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-/egaiTfR14YySqa/N1tKf4M0pPzhuUxhDSshblwaUnk="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "N:\\Ky5\\Block2\\CSharp6\\AssFinal_PH55482\\AssFinal_PH55482\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "428"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"/egaiTfR14YySqa/N1tKf4M0pPzhuUxhDSshblwaUnk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 06 Aug 2025 16:36:22 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-/egaiTfR14YySqa/N1tKf4M0pPzhuUxhDSshblwaUnk="
+        }
+      ]
+    }
+  ]
+}
